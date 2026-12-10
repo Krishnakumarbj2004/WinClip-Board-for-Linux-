@@ -1,0 +1,160 @@
+TAP version 13
+# Subtest: empty history
+ok 1 - empty history
+  ---
+  duration_ms: 2.207319
+  type: 'test'
+  ...
+# Subtest: newest first
+ok 2 - newest first
+  ---
+  duration_ms: 1.135112
+  type: 'test'
+  ...
+# Subtest: duplicates move to top and preserve pins
+ok 3 - duplicates move to top and preserve pins
+  ---
+  duration_ms: 0.301072
+  type: 'test'
+  ...
+# Subtest: 25 item cap evicts oldest unpinned
+ok 4 - 25 item cap evicts oldest unpinned
+  ---
+  duration_ms: 0.769804
+  type: 'test'
+  ...
+# Subtest: all pinned capacity refuses new item
+ok 5 - all pinned capacity refuses new item
+  ---
+  duration_ms: 0.420321
+  type: 'test'
+  ...
+# Subtest: clear leaves only pins
+ok 6 - clear leaves only pins
+  ---
+  duration_ms: 0.227841
+  type: 'test'
+  ...
+# Subtest: delete pinned and unpinned
+ok 7 - delete pinned and unpinned
+  ---
+  duration_ms: 0.264707
+  type: 'test'
+  ...
+# Subtest: pin toggles and unknown pin rejected
+ok 8 - pin toggles and unknown pin rejected
+  ---
+  duration_ms: 0.201201
+  type: 'test'
+  ...
+# Subtest: persistence round trip retains only pins and order
+ok 9 - persistence round trip retains only pins and order
+  ---
+  duration_ms: 0.624096
+  type: 'test'
+  ...
+# Subtest: unicode text preserved
+ok 10 - unicode text preserved
+  ---
+  duration_ms: 0.555333
+  type: 'test'
+  ...
+# Subtest: 4 MiB max accepted; oversize refused
+ok 11 - 4 MiB max accepted; oversize refused
+  ---
+  duration_ms: 101.615497
+  type: 'test'
+  ...
+# Subtest: combined formats capped
+ok 12 - combined formats capped
+  ---
+  duration_ms: 38.941643
+  type: 'test'
+  ...
+# Subtest: corrupted stored entry rejected
+ok 13 - corrupted stored entry rejected
+  ---
+  duration_ms: 0.210165
+  type: 'test'
+  ...
+# Subtest: unsupported MIME and file copies skipped
+ok 14 - unsupported MIME and file copies skipped
+  ---
+  duration_ms: 0.446309
+  type: 'test'
+  ...
+# Subtest: password-manager hints case insensitive
+ok 15 - password-manager hints case insensitive
+  ---
+  duration_ms: 0.074602
+  type: 'test'
+  ...
+# Subtest: plain and HTML supported
+ok 16 - plain and HTML supported
+  ---
+  duration_ms: 0.087942
+  type: 'test'
+  ...
+# Subtest: image bytes round trip
+ok 17 - image bytes round trip
+  ---
+  duration_ms: 0.247141
+  type: 'test'
+  ...
+# Subtest: editor paste restores clipboard and sends Ctrl+V in reverse release order
+ok 18 - editor paste restores clipboard and sends Ctrl+V in reverse release order
+  ---
+  duration_ms: 6.14305
+  type: 'test'
+  ...
+# Subtest: Ptyxis terminal sends Ctrl+Shift+V
+ok 19 - Ptyxis terminal sends Ctrl+Shift+V
+  ---
+  duration_ms: 1.461281
+  type: 'test'
+  ...
+# Subtest: waits for original window focus to return
+ok 20 - waits for original window focus to return
+  ---
+  duration_ms: 1.289944
+  type: 'test'
+  ...
+# Subtest: never sends paste keys to another focused window
+ok 21 - never sends paste keys to another focused window
+  ---
+  duration_ms: 1.546759
+  type: 'test'
+  ...
+# Subtest: waits for Super release before pasting
+ok 22 - waits for Super release before pasting
+  ---
+  duration_ms: 1.218477
+  type: 'test'
+  ...
+# Subtest: auto-paste disabled still restores clipboard
+ok 23 - auto-paste disabled still restores clipboard
+  ---
+  duration_ms: 1.411246
+  type: 'test'
+  ...
+# Subtest: locked session cancels queued paste
+ok 24 - locked session cancels queued paste
+  ---
+  duration_ms: 1.096024
+  type: 'test'
+  ...
+# Subtest: key injection error releases previously pressed keys
+ok 25 - key injection error releases previously pressed keys
+  ---
+  duration_ms: 1.86119
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 221.718304
