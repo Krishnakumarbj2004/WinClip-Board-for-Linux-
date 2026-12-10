@@ -1,3 +1,149 @@
+# WinClip — Windows-Style Clipboard for Linux
+
+WinClip is a lightweight, Windows 11-inspired clipboard history application for Fedora Linux running GNOME. It brings the familiar **Win + V** clipboard experience to Linux, with a modern interface and a Windows-style application icon.
+
+## Features
+
+- Windows-style clipboard history interface.
+- Super + V (Win + V) global keyboard shortcut.
+- Automatic clipboard history capture.
+- Text, HTML and supported image clipboard history.
+- Automatic pasting into the previously focused application.
+- Pin, unpin and delete clipboard entries.
+- Clear all unpinned clipboard entries.
+- Retain pinned entries across restarts.
+- Automatic light and dark theme support.
+- Keyboard and mouse navigation.
+- Stores up to 25 clipboard entries.
+- Native GNOME integration with no Electron dependencies.
+- Completely offline, with no telemetry or cloud services.
+
+## System Requirements
+
+| Requirement | Supported |
+|---|---|
+| Operating system | Fedora Linux 45 |
+| Desktop environment | GNOME Shell 51 |
+| Display server | Wayland / X11 (X11 not live-tested) |
+| Root privileges | Not required |
+| Internet connection | Not required after installation |
+
+Other Linux distributions and GNOME versions are not officially supported in this release.
+
+## Installation
+
+### Method 1 — Download ZIP
+
+1. Visit the GitHub repository.
+2. Click the green **Code** button.
+3. Select **Download ZIP**.
+4. Extract the downloaded ZIP file.
+5. Open a terminal inside the extracted folder containing `install.sh`.
+6. Run:
+
+```bash
+bash install.sh
+```
+
+7. Log out and log back in.
+8. Enable the extension if it is not already enabled:
+
+```bash
+gnome-extensions enable winclip@local.desktop
+```
+
+Press **Super + V** to open your clipboard history.
+
+**Note:** Do not run the installer using sudo.
+
+### Method 2 — Clone using Git
+
+```bash
+git clone https://github.com/YOUR_USERNAME/WinClip.git
+cd WinClip
+bash install.sh
+```
+
+Log out and log back in after installation.
+
+## Keyboard Shortcuts
+
+| Shortcut | Action |
+|---|---|
+| Win + V | Open clipboard history |
+| Ctrl + C | Copy |
+| Ctrl + X | Cut |
+| Ctrl + V | Paste |
+| Up / Down Arrow | Navigate clipboard history |
+| Enter | Select and paste an entry |
+| Esc | Close clipboard history |
+
+## Updating
+
+Navigate to the cloned repository and run:
+
+```bash
+git pull
+bash install.sh
+```
+
+Log out and log back in to load the updated version. Existing pinned clipboard entries are preserved.
+
+## Uninstallation
+
+To uninstall WinClip:
+
+```bash
+bash ~/.local/share/winclip-app/uninstall.sh
+```
+
+To uninstall WinClip and permanently remove its stored clipboard history:
+
+```bash
+bash ~/.local/share/winclip-app/uninstall.sh --purge
+```
+
+## Troubleshooting
+
+If WinClip does not open, check the extension status:
+
+```bash
+gnome-extensions info winclip@local.desktop
+```
+
+Check for application errors:
+
+```bash
+journalctl -b _COMM=gnome-shell --no-pager | grep -i winclip | tail -n 40
+```
+
+If automatic pasting fails in a particular application, select the clipboard entry and manually press Ctrl + V.
+
+When reporting an issue, include your Fedora version, GNOME Shell version, session type and relevant error logs.
+
+## Privacy and Security
+
+WinClip operates entirely on your local machine. Clipboard data is never transmitted to external servers.
+
+Unpinned clipboard history is temporary, while pinned entries are stored locally with restricted file permissions. Pinned entries are not encrypted. Avoid pinning passwords, authentication tokens or other sensitive information.
+
+## Development Status
+
+WinClip is currently under active development. Automated tests cover clipboard history management and simulated paste behaviour. Compatibility and automatic pasting may vary across desktop sessions and applications.
+
+## Contributions
+
+Contributions, feature requests, bug reports and suggestions are welcome. Feel free to open an issue or submit a pull request.
+
+## Disclaimer
+
+WinClip is an independent, Windows-inspired open-source project. It is not affiliated with, endorsed by or developed by Microsoft.
+
+
+
+
+
+
 # Version 1.2 / GNOME extension version 3
 
 See GNOME51-UPDATE.txt for current changes and test limitations. After install, log out and back in. Test from a focused text editor rather than the launcher. Pinned history is preserved.
