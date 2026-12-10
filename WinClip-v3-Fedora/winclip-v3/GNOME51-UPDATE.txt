@@ -1,0 +1,7 @@
+WinClip v1.2 / extension version 3
+- Removes obsolete grab-state call.
+- Registers a uniquely named shortcut, ignores auto-repeat, uses popup action mode.
+- Waits for original window focus and modifier release before virtual paste; logs errors without clipboard content.
+- Recognizes Ptyxis terminal; fixes outside-click coordinate handling.
+- Installation sets Win+V and auto-paste; compile schema on Fedora and log out/in.
+- 25 Node tests (17 history, 8 simulated paste), JS and Bash syntax, XML parse verified. Live GNOME integration and schema compilation not tested in this environment.
